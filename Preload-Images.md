@@ -9,13 +9,13 @@ Or activate the utility on the Speedy Performance Utilities wp-admin Settings pa
 ## Using the Post Meta Box
 This post meta box will be visible when editing a post, page, or custom post type post. You can specify the absolute or relative URLs of up to 3 images, and screen dimensions where the image(s) should be preloaded on the frontend of the post or page. If screen dimensions are not specified then the image(s) will be preloaded for all screen sizes.  
 
-<img width="631" height="225" alt="Preload Images post meta box screenshot" src="https://github.com/user-attachments/assets/20251759-2d52-407e-885d-c027eb178cca" />
+<img width="631" height="225" alt="Preload Images post meta box screenshot" src="https://github.com/user-attachments/assets/e43709e5-7423-4e46-a65a-b2d8eebbf55d" />
 
 
 ## Using the Elementor Post/Page Settings Panel
 This settings panel will be visible when editing a post, page, or custom post type post in Elementor. It is found below the "General Settings" in the Post/Page Settings panel. You can specify the absolute or relative URLs of up to 3 images, and screen dimensions where the image(s) should be preloaded on the frontend of the post or page. If screen dimensions are not specified then the image(s) will be preloaded for all screen sizes.  
 
-<img width="140" height="342" alt="Elementor page settings panel screenshot" src="https://github.com/user-attachments/assets/04569e19-21ae-459a-b918-f9fdc52d413b" />
+<img width="140" height="342" alt="Elementor page settings panel screenshot" src="https://github.com/user-attachments/assets/ea27748b-c060-45b4-aba7-399b4f17f244" />
 
 
 ## Using the WordPress filter
