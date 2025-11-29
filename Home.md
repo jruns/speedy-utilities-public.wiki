@@ -2,7 +2,7 @@ Welcome to the Speedy Performance Utilities WordPress plugin wiki!
 
 Speedy Performance Utilities is a WordPress plugin to improve the performance of a WordPress website. It includes several utilities that can be activated and configured in order to improve various aspects of your website.  
 
-This private plugin is only available to mission-driven and progressive organizations. Please [contact me](mailto:jason.runs@proton.me) for the installation file.
+This private plugin is only available to positive mission-driven, vegan, climate-friendly, and progressive organizations. Please [contact me](mailto:jason.runs@proton.me) for the installation file.
 
 ### Plugin installation:
 
